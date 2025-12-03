@@ -2,6 +2,7 @@ import 'package:belajarwidget/belajar_listview.dart';
 import 'package:belajarwidget/day1.dart';
 import 'package:belajarwidget/drawer.dart';
 import 'package:belajarwidget/slicing_asesmen.dart';
+import 'package:belajarwidget/widget_dasar.dart';
 import 'package:flutter/material.dart';
 
 class BottomNavbar extends StatefulWidget {
@@ -16,6 +17,7 @@ class _BottomNavbarState extends State<BottomNavbar> {
   int bottomIndex = 0;
 
   final pages = [
+    WidgetDasar(),
     Day1(),
     BelajarListView(),
     SlicingAsesmen(),
